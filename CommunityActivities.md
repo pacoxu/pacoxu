@@ -18,6 +18,8 @@ Includes activities organization, speeches and Program Committees work.
 - Community Activities: [KubeCon Speaker 📺](https://www.youtube.com/playlist?list=PLROmsd5kH8pBiN0Km1EepbzKoDiM5S6Ok) & Program Committee Member 👥📋 & Event Organizer 🤝🎖️
   - 2026
     - 🎙️ [KCD Beijing & vLLM Day 2026](https://community2.cncf.io/events/details/cncf-kcd-beijing-presents-kcd-beijing-vllm-2026/) Speaker
+      - 超大集群还是多集群？如何定位关键瓶颈 — 徐俊杰（DaoCloud），郭奇峰（DaoCloud）
+      - 📄 [Presentation slides (PPTX)](presentations/KCD%20Beijing%202026%20-%20超大集群还是多集群？如何定位关键瓶颈.pptx)
     - 🎙️ [KCD Hangzhou 2026](https://sessionize.com/view/9wf3k38o/GridSmart?format=Embed_Styled_Html&isDark=False&title=KCD%20Hangzhou%202026) (🇨🇳Hangzhou), Nov 28
       - 从 agent-sandbox 1.0 到 Dynamic Containers：Agent 正在成为 K8s 一等公民 (Agent Infra 闪电演讲, 15:30–15:45)
       - 📄 [Presentation slides (PDF)](presentations/KCD%20Hangzhou%202026%20-%20Agent%20Sandbox%20to%20Dynamic%20Containers.pdf)
@@ -30,6 +32,7 @@ Includes activities organization, speeches and Program Committees work.
       - [Explore TAG Workloads Foundation: Core Runtime, Batch Scheduling, and Moar](https://www.youtube.com/watch?v=FkuUMUZWO-g) - Marlow Warnicke, NVIDIA; Yuan Tang, TensorScale AI; Stephen Rust, Akamai Cloud; Paco Xu, DaoCloud & Rajas Kakodkar, VMware by Broadcom
   - 2025
     - 📺 KCD Hangzhou 2025: [Keynotes-2 Kubernetes 社区新动向：AI Gateway, Integration 与 Conformance 工作组建立](https://www.bilibili.com/video/BV1LkUYBCEZ1)
+      - 📄 [Presentation slides (PPTX)](presentations/KCD%20Hangzhou%202025%20-%20Kubernetes%20%E7%A4%BE%E5%8C%BA%E6%96%B0%E5%8A%A8%E5%90%91.pptx)
     - 🎙️ 开猿面对面：[对话PacoXu（二）：AI与程序员，云原生与社区，五代史与足球](https://juejin.cn/post/7579921879974117422)
     - 👥📋 CNCF [TAG Workloads Chair](https://github.com/cncf/toc/issues/1659)
     - 🎡 开源之夏 [基于 KEDA 实现 llmaz Serverless 弹性扩展](https://summer-ospp.ac.cn/)
