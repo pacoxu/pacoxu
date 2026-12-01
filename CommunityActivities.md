@@ -30,6 +30,7 @@ Includes activities organization, speeches and Program Committees work.
       - [Explore TAG Workloads Foundation: Core Runtime, Batch Scheduling, and Moar](https://www.youtube.com/watch?v=FkuUMUZWO-g) - Marlow Warnicke, NVIDIA; Yuan Tang, TensorScale AI; Stephen Rust, Akamai Cloud; Paco Xu, DaoCloud & Rajas Kakodkar, VMware by Broadcom
   - 2025
     - 📺 KCD Hangzhou 2025: [Keynotes-2 Kubernetes 社区新动向：AI Gateway, Integration 与 Conformance 工作组建立](https://www.bilibili.com/video/BV1LkUYBCEZ1)
+      - 📄 [Presentation slides (PPTX)](presentations/KCD%20Hangzhou%202025%20-%20Kubernetes%20%E7%A4%BE%E5%8C%BA%E6%96%B0%E5%8A%A8%E5%90%91.pptx)
     - 🎙️ 开猿面对面：[对话PacoXu（二）：AI与程序员，云原生与社区，五代史与足球](https://juejin.cn/post/7579921879974117422)
     - 👥📋 CNCF [TAG Workloads Chair](https://github.com/cncf/toc/issues/1659)
     - 🎡 开源之夏 [基于 KEDA 实现 llmaz Serverless 弹性扩展](https://summer-ospp.ac.cn/)
