@@ -48,6 +48,7 @@ Includes activities organization, speeches and Program Committees work.
   - 2024
     - 🤝🎖️ KubeCon + CloudNativeCon + Open Source Summit + AI_Dev China 2024 🇨🇳🇭🇰 **Co-Chair**
       - 📺 [Keynote: Kubernetes Community and Cloud Native Activities in China - Paco Xu & Wei Cai](https://www.youtube.com/watch?v=c9YVuEkJGR0)
+      - 📄 [Presentation slides (PPTX, English)](presentations/KubeCon%20China%202024%20-%20Kubernetes%20Community%20and%20Cloud%20Native%20Activities%20in%20China%20-%20English.pptx) · [中文](presentations/KubeCon%20China%202024%20-%20Kubernetes%20Community%20and%20Cloud%20Native%20Activities%20in%20China%20-%20中文.pptx)
     - 🎗️🌍 Kaiyuanshe [2024 China Open Source Pioneers 33](https://segmentfault.com/a/1190000045676331?utm_source=sf-homepage-headline) by segmentfault
     - 🏅 Second Prize in the Open Source Track of the [2024 China Internet Development Innovation and Investment Competition](https://bjos.oschina.net/cgfb-n184.html#cons)
     - 🔊 [Kubernetes Podcast from Google]: [Leading Kubernetes into its Second Decade](https://kubernetespodcast.com/episode/228-new-leads/)
@@ -68,8 +69,11 @@ Includes activities organization, speeches and Program Committees work.
     - 🤝🎖️ [Kubernetes Contributor Summit China🇨🇳](https://www.kubernetes.dev/events/2023/kcscn/) Organizer: Shanghai.
     - 👥📋 KubeCon China(🇨🇳Shanghai) as Program Committee Member:
       - 📺 [Kubernetes SIG Node Intro and Deep Dive](https://kccncosschn2023.sched.com/event/4a2746baff6af89d668edc2eabbcf906) - Paco Xu, DaoCloud & Xiongxiong Yuan, Gitlab China
+        - 📄 [Presentation slides (PPTX, English)](presentations/KubeCon%20China%202023%20-%20Kubernetes%20SIG%20Node%20Intro%20and%20Deep%20Dive%20-%20English.pptx) · [中文](presentations/KubeCon%20China%202023%20-%20Kubernetes%20SIG%20Node%20Intro%20and%20Deep%20Dive%20-%20中文.pptx)
       - 📺 [How Can Pod Start-up Be Accelerated on Nodes in Large Clusters?](https://sched.co/1PTFR)  - Paco Xu, DaoCloud & Byron Wang, Birentech
+        - 📄 [Presentation slides (PPTX)](presentations/KubeCon%20China%202023%20-%20Speed%20Up%20Pod%20Startup.pptx)
     - 📺 KubeCon EU(🇳🇱Amsterdam): [Kubeadm Deep Dive](https://kccnceu2023.sched.com/event/1Iki0/kubeadm-deep-dive-rohit-anand-nec-paco-xu-dao-cloud) - Rohit Anand, NEC & Paco Xu, Dao Cloud
+      - 📄 [Presentation slides (PPTX)](presentations/KubeCon%20EU%202023%20-%20Kubeadm%20Deep%20Dive.pptx)
   - 🤝🎖️ 2022 [KCD 🇨🇳Chengdu🐼](https://community.cncf.io/kcd-chengdu/) Organizer
   - 2021
     - 📺 KubeCon China(Virtual🇨🇳): [Kubernetes SIG Node: Intro and Deep Dive](https://kccncosschn21.sched.com/event/pccE/kubernetes-sig-nodedaeptao-ye-ge-kubernetes-sig-node-intro-and-deep-dive-paco-daocloud) - Paco, DaoCloud
