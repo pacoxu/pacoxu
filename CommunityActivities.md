@@ -20,6 +20,7 @@ Includes activities organization, speeches and Program Committees work.
     - 🎙️ [KCD Beijing & vLLM Day 2026](https://community2.cncf.io/events/details/cncf-kcd-beijing-presents-kcd-beijing-vllm-2026/) Speaker
     - 🎙️ [KCD Hangzhou 2026](https://sessionize.com/view/9wf3k38o/GridSmart?format=Embed_Styled_Html&isDark=False&title=KCD%20Hangzhou%202026) (🇨🇳Hangzhou), Nov 28
       - 从 agent-sandbox 1.0 到 Dynamic Containers：Agent 正在成为 K8s 一等公民 (Agent Infra 闪电演讲, 15:30–15:45)
+      - 📄 [Presentation slides (PDF)](presentations/KCD%20Hangzhou%202026%20-%20Agent%20Sandbox%20to%20Dynamic%20Containers.pdf)
     - 👥📋 KubeCon EU(🇳🇱Amsterdam) as Program Committee Member
     - 👥📋 KubeCon Japan(🇯🇵Yokohama) as Program Committee Member
     - 👥📋 [KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China 2026](https://www.lfopensource.cn/kubecon-cloudnativecon-openinfra-summit-pytorch-conference-china/program/schedule/) as Program Committee Member and Speaker
