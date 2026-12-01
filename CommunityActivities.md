@@ -39,8 +39,10 @@ Includes activities organization, speeches and Program Committees work.
     - 👥📋 [Kubernetes New Contributor Orientation](https://www.youtube.com/watch?v=5UABmfrYu9s) - Paco Xu, DaoCloud; ZhenYu Jiang & Mengjiao Liu, Independent
     - 👥📋 KubeCon EU(🏴󠁧󠁢󠁥󠁮󠁧󠁿London) as Program Committee Track Chair
       - [A Huge Cluster or Multi-Clusters? Identifying the Bottleneck](https://www.youtube.com/watch?v=6l5zCt5QsdY) - Paco Xu, DaoCloud & Saiyam Pathak, Loft Labs
+      - 📄 [Presentation slides (PPTX)](presentations/KubeCon%20EU%202025%20-%20A%20Huge%20Cluster%20or%20Multi-Clusters%20-%20Identifying%20the%20Bottleneck.pptx)
     - 👥📋 KubeCon China (🇭🇰Hong Kong) as Program Committee Member · [Videos](https://www.youtube.com/playlist?list=PLj6h78yzYM2P1xtALqTcCmRAa6142uERl)
       - June 10th: [Kubernetes New Contributor Orientation](https://www.youtube.com/watch?v=5UABmfrYu9s&list=PLj6h78yzYM2P1xtALqTcCmRAa6142uERl&index=59&t=1294s) - Paco Xu, DaoCloud; ZhenYu Jiang, Mashang Consumer Finance; Mengjiao Liu, Independent
+      - 📄 [Presentation slides (PPTX)](presentations/KubeCon%20China%202025%20-%20Kubernetes%20New%20Contributor%20Orientation.pptx)
     - 👥📋 KubeCon Japan as Program Committee Member
     - 🎗️🌍 [LFAPAC Evangelist 2025](https://evangelists.linuxfoundation.cn/evangelists)
   - 2024
@@ -52,14 +54,17 @@ Includes activities organization, speeches and Program Committees work.
     - 👥📋 KubeCon North America(🇺🇸Salt Lake City) as Program Committee Track Chair🪑
     - 👥📋 KubeCon EU(🇫🇷Paris) as Program Committee Member:
       - 📺 [Kubernetes Steering Committee: Genesis, Bootstrap, Now & Future](https://sched.co/1YhgX) - Nabarun Pal, Broadcom & Paco Xu, DaoCloud
+      - 📄 [Presentation slides (PPTX)](presentations/KubeCon%20EU%202024%20-%20Kubernetes%20Steering%20Committee%20Genesis%20Bootstrap%20Now%20and%20Future.pptx)
       - 📺 [Kubernetes Contributor Summit](https://www.kubernetes.dev/events/2024/kcseu/): [Steering AMA](https://youtu.be/1Ia75WgGC0g?si=5EjP7XlzgM1-q-8O) - Kubernetes Steering Committee
     - 👥📋 KubeCon India(🇮🇳) as Program Committee Member
     - 👥🎗️ Kubernetes [v1.30 Release Signal Team](https://github.com/kubernetes/sig-release/blob/master/releases/release-1.30/release-team.md) Lead (2024 Q1)
     - 📺 KCD Shanghai🇨🇳: [Cloud Native Novice & OpenSource Education Track: 01-Kubernetes Contributor Journeys](https://www.bilibili.com/video/BV1nD421T786/?spm_id_from=333.999.0.0) with Nikhita Raghunath & Madhav Jivrajani.
+      - 📄 [Presentation slides (PPTX)](presentations/KCD%20Shanghai%202024%20-%20Kubernetes%20Contributor%20Journeys.pptx)
     - 🎗️🌍 [LFAPAC Evangelist 2024](https://mp.weixin.qq.com/s/AMyvpOgAWUmWk8PkrrJa6A)
   - 2023
     - 🤝🎖️ KCSNA, Kubernetes [Contributor Award](https://www.kubernetes.dev/community/awards/2023/) 2023: SIG Node.
     - 🎤 OpenAtom Developer Conference Maintainer Track(Wuxi🇨🇳): [Kubernetes WG-LTS Update and Yearly Upgrade Support](https://www.openatom.org/journalism/detail/q8D7Rf8Cioam).
+      - 📄 [Presentation slides (PPTX)](presentations/OADC%202023%20-%20Kubernetes%20LTS%20进展和年度升级支持.pptx)
     - 🤝🎖️ [Kubernetes Contributor Summit China🇨🇳](https://www.kubernetes.dev/events/2023/kcscn/) Organizer: Shanghai.
     - 👥📋 KubeCon China(🇨🇳Shanghai) as Program Committee Member:
       - 📺 [Kubernetes SIG Node Intro and Deep Dive](https://kccncosschn2023.sched.com/event/4a2746baff6af89d668edc2eabbcf906) - Paco Xu, DaoCloud & Xiongxiong Yuan, Gitlab China
