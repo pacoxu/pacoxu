@@ -4,14 +4,13 @@ Includes activities organization, speeches and Program Committees work.
 
 <sub>🎙️ speaking · 📢 CFP open · 📅 on the calendar — more developer events in China: [developers-conferences-agenda](https://github.com/pacoxu/developers-conferences-agenda)</sub>
 
-- **Nov 28, 2026** · 🎙️ [KCD Hangzhou 2026](https://sessionize.com/view/9wf3k38o/GridSmart?format=Embed_Styled_Html&isDark=False&title=KCD%20Hangzhou%202026) · 🇨🇳 Hangzhou
 - **Mar 15–18, 2027** · 📅 [KubeCon EU 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe-2027/) · 🇪🇸 Barcelona
 - **Mar 20, 2027** · 🎙️ KCD Beijing 2027 · 🇨🇳 Beijing
 - **Aug 25–26, 2027** · 📅 [KubeCon Japan 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) · 🇯🇵 Yokohama
 - **2027, date TBA** · 📅 [KubeCon China 2027](https://www.lfopensource.cn/open-nexus-china/) · 🇨🇳
 - **Nov 8–11, 2027** · 📅 [KubeCon NA 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/) · 🇺🇸 New Orleans
 - **Apr 24–27, 2028** · 📅 [KubeCon EU 2028](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe-2028/) · 🇩🇪 Berlin
-- **2028, date TBA** · 📅 [KubeCon NA 2028](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2028/) · 🇺🇸
+- **Dec 11–14, 2028** · 📅 [KubeCon NA 2028](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2028/) · 🇺🇸 Denver, Colorado
 
 ## Activities by year
 
