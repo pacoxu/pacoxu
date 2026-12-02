@@ -6,8 +6,9 @@ Includes activities organization, speeches and Program Committees work.
 
 - **Mar 15–18, 2027** · 📅 [KubeCon EU 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe-2027/) · 🇪🇸 Barcelona
 - **Mar 20, 2027** · 🎙️ KCD Beijing 2027 · 🇨🇳 Beijing
+- **May 12–13, 2027** · 📅 [KubeCon China 2027](https://www.lfopensource.cn/open-nexus-china/) · 📢 [CFP](https://sessionize.com/open-nexus-china-2027/) · 🇨🇳 Shanghai
 - **Aug 25–26, 2027** · 📅 [KubeCon Japan 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-japan/) · 🇯🇵 Yokohama
-- **2027, date TBA** · 📅 [KubeCon China 2027](https://www.lfopensource.cn/open-nexus-china/) · 🇨🇳
+- **Sep 9–10, 2027** · 📅 [KubeCon India 2027](https://events.linuxfoundation.org/open-nexus-india/) · 🇮🇳 Bengaluru
 - **Nov 8–11, 2027** · 📅 [KubeCon NA 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/) · 🇺🇸 New Orleans
 - **Apr 24–27, 2028** · 📅 [KubeCon EU 2028](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe-2028/) · 🇩🇪 Berlin
 - **Dec 11–14, 2028** · 📅 [KubeCon NA 2028](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2028/) · 🇺🇸 Denver, Colorado
