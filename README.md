@@ -8,7 +8,7 @@
 <sub>Past: [KubeCon China 2024](https://events.linuxfoundation.org/archive/2024/kubecon-cloudnativecon-open-source-summit-ai-dev-china/) Co-Chair · KubeCon NA 2024 & EU 2025 Track Chair · [LFAPAC Evangelist](https://evangelists.linuxfoundation.cn/evangelists) 2024/25</sub>
 
 - 🔭 **Now:** AI infra & LLM inference ([vLLM](https://github.com/vllm-project/vllm)) · DRA & [Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) · Kubernetes performance — notes in [AI-Infra](https://github.com/pacoxu/AI-Infra)
-- 🎙️ **Talks:** next at [KCD Hangzhou](https://sessionize.com/view/9wf3k38o/GridSmart?format=Embed_Styled_Html&isDark=False&title=KCD%20Hangzhou%202026), Nov 28 (agent-sandbox → Dynamic Containers) · recently at [KubeCon NA 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2026/) (Steering AMA, TAG Workloads)
+- 🎙️ **Talks:** recently at [KCD Hangzhou 2026](https://sessionize.com/view/9wf3k38o/GridSmart?format=Embed_Styled_Html&isDark=False&title=KCD%20Hangzhou%202026) (Agent Sandbox → Dynamic Containers) and [KubeCon NA 2026](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2026/) (Steering AMA, TAG Workloads) · possibly next at [KubeCon EU 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-europe-2027/), Mar 15–18 in Barcelona
 - 📚 **More:** [events & talks](https://github.com/pacoxu/pacoxu/blob/master/CommunityActivities.md) · [videos](https://www.youtube.com/playlist?list=PLROmsd5kH8pBiN0Km1EepbzKoDiM5S6Ok) · [blog](https://github.com/pacoxu/pacoxu/blob/master/blog-list.md) · [RSS](https://raw.githubusercontent.com/pacoxu/pacoxu/master/feed.xml)
 
 <p>
