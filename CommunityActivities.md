@@ -1,3 +1,5 @@
+English | [简体中文](CommunityActivities.zh-CN.md)
+
 Includes activities organization, speeches and Program Committees work.
 
 ## Upcoming events
