@@ -1,5 +1,6 @@
 ## Related Writing Elsewhere
 
+- [More than fake nodes: Who uses KWOK and how](https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/) [Author]
 - [The Shift to cgroup v2 in Kubernetes: What You Need to Know](https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/) [Author]
 - [Kubernetes v1.37：Memory QoS 进阶到 Beta](https://kubernetes.io/zh-cn/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/) [Translator]
 - [Kubernetes v1.37：工作负载感知调度继续演进](https://kubernetes.io/zh-cn/blog/2026/09/08/kubernetes-v1-37-advancing-workload-aware-scheduling/) [Translator]
